@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.box {
+    background-color: #1b71f4;
+    margin: auto;
+    padding: 20px 50px;
+    /*Los filtros aplican efectos especiales*/
+    filter: drop-shadow(0px 0px 15px #000);
+    /* Rota la paleta de colores */
+    filter: hue-rotate(50deg);
+    /* Filtro de fondo */
+    backdrop-filter: contrast(3);
+    border: 3px solid #000;
+    /* filter: invert(0.4); Invierte los colores */
+}
+img {
+    max-width: 50%;
+    object-fit: cover;
+}
+/*----- Transformaciones -----*/
+img {
+    /* Va a ser un 1.5 de su tamaño */
+    scale: 1.5;
+    /* Otra forma de hacerlo */
+    transform: scale(1.5);
+    /* Inclinacion */
+    transform: skew(5deg);
+    /* Desplazar un elemento en los ejes x e y */
+    translate: 50px 100px;
+}
+.box:last-child {
+    /* rota 20 grados */
+    transform: rotate(60deg);
+}
+.box:last-child:hover {
+    transform: skew(90deg);
+}

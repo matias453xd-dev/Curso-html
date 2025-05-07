@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*grid afecta los margenes*/
+/* grid-template-columns: Medida de cualquier columnas*/
+/* grid-template-rows: Medida de cualquier fila*/
+.grid {
+    display: grid;
+    height: 80vh;
+    /*auto-fit realiza un auto ajuste
+    segun el tamaño de la pagina*/
+    grid-template-columns: repeat(auto-fit, 1fr);
+    grid-template-rows: repeat(3, minmax(100px,300px));
+    grid-auto-rows: 150px;
+    /*Al crear nuevos items, se crean en columnas*/
+    grid-auto-flow: row;
+    grid-auto-columns: 100px;
+    border: 3px solid #000;
+    /*Forma correcta de crear separaciones 
+    entre elementos*/
+    column-gap: 20px;
+    row-gap: 10px;
+    margin: auto;
+    width: 90vw;
+}
+ 
+.grid-item {
+    background-color: rgb(91, 159, 255);
+    margin: 10px;
+    padding: 10px;
+    font-size: 25px;
+    color: #fff;
+    width: 45%;
+    display: inline;
+}

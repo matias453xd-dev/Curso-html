@@ -1,0 +1,17 @@
+/*El cambio que va a quedar va a ser el ultimo*/
+h1 {
+    color: red;
+}
+h1 {
+    color: blue;
+}
+/*Depende del nivel de especificidad*/
+/*Llamarlo por la clase tiene mas especificidad*/
+.titulo {
+    color: red;
+}
+/*Llamarlo por el id tiene aun mas especificidad*/
+#hola {
+    font-family: 'Courier New', Courier, monospace;
+    color: green;
+}

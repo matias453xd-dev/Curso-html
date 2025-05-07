@@ -1,0 +1,18 @@
+body {
+    background: linear-gradient(to right,red,transparent);
+}
+.caja {
+    font-size: 25px;
+    width: 500px;
+    height: 400px;
+    margin: 20px;
+    background-color: transparent;
+    background-image: url(https://www.topmercato.com/wp-content/uploads/2024/02/Proyecto-nuevo-5-13.jpg);
+    background-size:cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 20px;
+    border: 6px solid rgb(14, 14, 177);
+}

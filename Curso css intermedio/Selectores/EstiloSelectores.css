@@ -1,0 +1,21 @@
+/* SELECTOR POR ATRIBUTO */
+img[src="assassin-s-creed-ii-video-games-assassin-s-creed-assassin-s-creed-brotherhood-wallpaper-preview.jpg"] {
+    border: 2px solid #000;
+}
+/* Selector descendiente */
+ul li {
+    color: red;
+}
+/* Selector por hijo directo */
+ul > strong {
+    border-bottom: 2px solid #000;
+}
+/* Selector adyacente */
+h1 + p {
+    color: blue;
+}
+/* Selector de hermanos generales
+h1 ~ p {
+    color: rgb(138, 0, 138);
+} 
+*/

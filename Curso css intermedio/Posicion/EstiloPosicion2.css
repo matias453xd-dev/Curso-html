@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*Fixed hace que se pegue a la pantalla*/
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: #f00;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    border: 2px solid #000;
+    border-right: 0;
+    box-shadow: 0px 0px 40px #000;
+}
+.contenedor {
+    padding: 1000px;
+    background-color: #00f;
+    position: relative;
+}

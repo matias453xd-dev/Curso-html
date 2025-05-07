@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+}
+.flex-item {
+    width: 50px;
+    height: 30px;
+    background-color: #f00;
+    margin: 10px;
+    padding: 75px;
+    color: white;
+    text-align: center;
+    border-radius: 3px;
+    order: 1;
+}
+.flex-item:first-child {
+    background-color: rgb(164, 0, 0); 
+    order: 2;
+}
+/*justify-content: start, va a estar en direccion al texto, empezando de izquierda a derecha*/
+/*aling items: stretch, los items se estiran para llenar el contenedor*/
+.Flexbox {
+    display: flex;
+    flex-direction: row-reverse;  
+    flex-wrap: wrap;
+    border: 2px solid #000;
+    margin: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+.flex-item:last-child {
+    background-color: rgb(96, 0, 0);
+    order: 3;
+}
+.Flexbox2 {
+    display: flex;
+    flex-direction: row;  
+    flex-wrap: wrap;
+    border: 2px solid #000;
+    margin: 20px;
+    justify-content: space-between;
+    align-content: center;
+}
+/*align-item, modifica a solo un item*/
+.flex-item-5 {
+    align-self: start;
+    background-color: #00f;
+}

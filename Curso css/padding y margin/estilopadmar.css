@@ -1,0 +1,23 @@
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: orange;
+    font-style: italic;
+    text-align: center;
+    background-color: aquamarine;
+    padding: 10px 0 15px 10px;
+}
+.formulario_input {
+    background-color: gold;
+    padding: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+div {
+    text-align: center;
+}
+.margenes {
+    background-color: red;
+    height: 115px;
+    width: 120px;
+    margin: 10px;
+}

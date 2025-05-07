@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+}
+/*Cuando vamos a imprimir, se ejecutan los cambios*/
+@media print {
+    body { 
+        font-size: 12pt;
+    }
+}
+/*Se muestra en pantalla, si la pantalla tiene 500px
+o menos*/
+@media screen and (max-width:500px) {
+    body {
+        font-size: 20px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+}

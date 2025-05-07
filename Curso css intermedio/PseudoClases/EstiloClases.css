@@ -1,0 +1,80 @@
+h1 {
+    color: #48e;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 30px;
+}
+/*Cuando pasamos el mouse por encima, cambia*/
+h1:hover {
+    color: #000;
+    background-color: #727272;
+}
+/*Se activa cuando clickeamos*/
+h1:active {
+    background-color: orange;
+    color: #fff;
+}
+/*Seleccionamos el primer elemento*/
+li:first-child {
+    color: #f00;
+}
+/*Seleccionamos el ultimo elemento*/
+li:last-child {
+    color: #00f;
+}
+/*Seleccionamos que elemento queremos cambiar*/
+li:nth-child(3) {
+    color: #0f0;
+}
+li {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    color: gold;
+}
+ul {
+    padding: 0px;
+}
+div {
+    border: 2px solid black;
+}
+/*Solo afecta a un elemento vacio*/
+div:empty {
+    background-color: #f00;
+    padding: 30px;
+    border: none;
+}
+input[type="checkbox"] {
+    margin: 30px;
+    color: #00f;
+}
+/*Ocurre una vez que lo hayas seleccionado*/
+input[type="checkbox"]:checked {
+    margin: 0px;
+}
+/*Seleccionando enlaces no visitados*/
+a:link {
+    color: #48e;
+}
+/*Seleccionando enlaces visitados*/
+a:visited {
+    color: #0f0;
+}
+/*Verificando si el input es valido o no*/
+input[type="email"]:invalid {
+    width: 100%;
+    color: #f00;
+}
+input[type="email"]:valid {
+    width: 100%;
+    color: #0f0;
+}
+label {
+    color: #000;
+}
+/*Si el input es valido o invalido la etiqueta cambia*/
+label:has(input[type="email"]:valid) {
+    color: #0f0;
+}
+label:has(input[type="email"]:invalid) {
+    color: #f00;
+}
+

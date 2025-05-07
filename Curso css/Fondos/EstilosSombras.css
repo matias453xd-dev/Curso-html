@@ -1,0 +1,38 @@
+.caja {
+    background-color: rgb(46, 3, 174);
+    height: 300px;
+    width: 80%;
+    background: linear-gradient(to right,rgb(46, 3, 174),transparent);
+    margin:auto;
+    margin-top: 20px;
+    box-shadow: 20px 20px 50px 10px #000;
+    padding: 10px;
+}
+body {
+    background-color: white;
+    margin: 0;
+}
+.caja2 {
+    background-color: rgb(46, 3, 174);
+    height: 300px;
+    width: 80%;
+    background: linear-gradient(to right,rgb(46, 3, 174),transparent);
+    margin:auto;
+    margin-top: 20px;
+    box-shadow: 0px 0px 40px 10px rgb(184, 0, 0, 7);
+    padding: 10px;
+}
+h4 {
+    padding: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 10px 5px 40px #f99;
+    margin-top: 5px;
+}
+.imagen {
+    width: 200px;
+    box-shadow: 0 0 40px 0 #000;
+    filter: drop-shadow(0px 0px 40px 0px #a900cf);
+    position: relative;
+    padding-left: 40%;
+    padding-right: 60%;
+}

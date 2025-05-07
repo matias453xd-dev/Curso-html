@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+}
+body,div,ul,li,a,h1,h2,h3,p {
+    margin: 0;
+    padding: 0;
+}
+body {
+    --bg-color: color-mix(in srgb, rgb(51, 105, 255) 70%, #fff);
+    --card-color: #fff;
+    --card-bg-color: #fff9;
+    --dark-color: #f44;
+    --text-color: #999;
+    background-image: url("Fondo\ morado\ oscuro.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Times New Roman', Times, serif;
+    height: 200dvh;
+}
+header {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    
+}
+.text__container {
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    display: flex;
+    font-size: clamp(1rem, 8vw, 12rem);
+    color: #444;
+    mix-blend-mode: lighten;
+    font-weight: 400;
+    justify-content: space-between;
+    width: 100%;
+    align-items:center;
+    padding: 2vw;
+    animation: bajar ;
+    animation-timeline: scroll();
+}
+.left-text {
+    color: var(--dark-color);
+    padding-left: 4vw;
+    
+}
+.right-text {
+    color: var(--text-color);
+}
+img {
+    filter: grayscale();
+    mix-blend-mode: darken;
+    position: fixed;
+    top: 0;
+    animation: aparecer both;
+    animation-timeline: scroll();
+    max-height: 100vh;
+}
+@keyframes aparecer {
+    0% {
+        opacity: 0.5;
+        filter: grayscale() drop-shadow(0px 0px 15px #0005);
+        translate: 0 -20%;
+        scale: .8;
+        mix-blend-mode: darken;
+    }
+    100% {
+        opacity: 1;
+        filter: grayscale() drop-shadow(0px 0px 10px #0005);
+        translate: 0 0;
+        scale: 1;
+        mix-blend-mode: none;
+    }
+}
+@keyframes bajar {
+    0% {
+        opacity: 0.5;
+        
+        translate: 0 -20%;
+        scale: .8;
+        mix-blend-mode: darken;
+    }
+    100% {
+        opacity: 1;
+        translate: 0 10;
+        scale: 1;
+        mix-blend-mode: none;
+    }
+}
