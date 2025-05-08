@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ccc;
+}
+div {
+    box-sizing: border-box;
+}
+.box {
+    margin: 20px;
+    background-color: #fff;
+    border: 4px solid #48e;
+    padding: 40px;
+    border-radius: 36px;
+    transition: border .3s steps(3);
+}
+.barra {
+    padding: 40px;
+    background-color: #48e;
+    border-radius: 30px;
+    width: 10%;
+    /* Tardará 2 segundos en aumentar y disminuir su ancho */
+    /* Los pasos son como los fps */
+    transition: width 2s steps(60), background-color .6s steps(60);
+
+}
+/* Cuando la barra esta activada aumenta su ancho al 100%*/
+/* Ahora cuando este activada se completará en 1 segundo */
+.barra:active {
+    width: 100%;
+    transition-duration: 1s;
+    background-color: #f48;
+}
+.box:has(.barra:active) {
+    border: 4px solid #f48;
+    transition-duration: 1s;
+} 
+
+/* -----Animacion basada en Sroll----- */
+
+/* Scroll es la barra lateral de las paginas, para subir o bajar */
+body {
+    height: 200vh;
+    scroll-timeline-name: --body;
+    scroll-timeline-axis: block;
+}
+.box {
+    padding: 6px;
+    border-radius: 30px;
+    position: fixed; /*Posicion fijada*/
+    width: 100%;
+}
+.barra {
+    animation-name: llenar-barra;
+    animation-fill-mode: both;
+    animation-timing-function: linear;
+    /*La animacion se basará en la barra del scroll*/
+    animation-timeline: scroll(); /*Nombre del scroll o solo "scroll()"*/
+     /*Rango de animacion */
+    animation-range-start: contain 10%; /*Cuando pase el 10% de la pagina se inicia*/
+    animation-range-end: contain 90%;
+    
+}
+.barra:active {
+    animation-play-state: paused;
+}
+@keyframes llenar-barra {
+    from {
+        width: 0%;
+    }
+    to {
+        width: 100%;
+        background-color: yellow;
+    }
+}

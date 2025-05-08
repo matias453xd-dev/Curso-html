@@ -1,0 +1,54 @@
+.card {
+    background-color: coral;
+    color:blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    border-width: 5px;
+    border-color: black;
+    border-style:solid;
+    border-radius: 20%;
+    box-shadow: 0 0 40px 0 #000;
+}
+body {
+    background-color: antiquewhite;
+    border-radius: 30%;
+}
+h1 {
+    background-color: rgb(35, 130, 255);
+    padding-top: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: 100px;
+    border-radius: 5px;
+    text-align: center;
+}
+p {
+    font-size: 10px;
+    padding: 20px;
+    text-align: justify;
+}
+.card_img {
+    width: 200px;
+    border-radius: 10px;
+}
+.card_2{
+    background-color: rgb(158, 28, 239);
+    color:coral;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 20%;
+    box-shadow: 20%;
+    box-shadow: 0 0 40px 0 #000;
+}

@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+div, body {
+    box-sizing: border-box;
+}
+/*De ser necesario, no hay que definir un height, ya que 
+se puede desbordar*/
+.bloque {
+    display: inline-block;
+    min-width: 200px;
+    background-color: rgb(91, 183, 0);
+    margin: auto;
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 4px;
+    padding: 10px;
+    font-size: 16px;
+}
+.flex-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    max-width: 500px;
+}
+/*Multimedia flexible*/
+/*Darle un max-width del 100%, hace que se ajuste a 
+varios dispositivos*/
+img {
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
+video { 
+    max-width: 100%;
+    aspect-ratio: 16/9;
+}

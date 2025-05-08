@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    background-color: #ccc;
+}
+.flex-item {
+    width: 50px;
+    height: 10px;
+    background-color: #f00;
+    margin: 10px;
+    padding: 75px;
+    color: white;
+    text-align: center;
+    flex-grow: 1; /*Con flex-grow ocupa todo el espacio disponible*/
+}
+/*Flex-basis, ajusta el tamaño base*/
+/*Flex-shrink ajusta el encogimiento*/
+/*Al tener flex-grow: 2, ocupa dos espacios disponibles*/
+.flex-item:first-child {
+   background-color: rgb(164, 0, 0);
+   flex-grow: 2;
+   flex-shrink: 0;
+}
+.Flexbox {
+    display: flex;
+    flex-direction: row-reverse;  
+    flex-wrap: wrap;
+    flex-flow: row;
+    justify-content: space-between;
+    background-color: #fff;
+    gap: 20px;
+}
+.flex-item:last-child {
+    background-color: rgb(96, 0, 0);
+    flex-shrink: 2;
+}
+.Flexbox-2 {
+    flex-basis: 50px;
+    direction: ltr;
+    flex-flow: column-reverse;
+    display: flexbox;
+}

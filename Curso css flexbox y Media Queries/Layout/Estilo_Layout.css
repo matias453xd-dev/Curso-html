@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    background-color: rgb(255, 162, 55);
+    color: black;
+    font-size: large;
+}
+/*Estilo del encabezado*/
+.header {
+    min-height: 50%;
+    box-sizing: border-box;
+    background-image: url("https://media.istockphoto.com/id/1367851585/es/foto/multitudes-de-personas-caminando-a-trav%C3%A9s-de-un-concurrido-cruce-peatonal-en-la-intersecci%C3%B3n.webp?b=1&s=170667a&w=0&k=20&c=l8h0RtxDcD0_ya2fRuIltUdtXxzGcdZ5Qrxi6YGuw3M=");
+    display: flex;
+    margin: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 100%;
+    margin: 20px;
+}
+h1 {
+    margin: 0;
+    font-size: 50px;
+    text-wrap: balance;
+}
+.header__overlay {
+    min-height: 100vh;
+    position: absolute;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+}
+p {
+    text-wrap: pretty;
+}
+div, header, nav, ul, h1, p, img {
+    box-sizing: border-box;
+    
+}
+/*Estilo de la barra de navegacion*/
+.nav {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 8px 100px 8px 40px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    margin-bottom: 10px;
+    box-shadow: 0 0px 15px #0006;
+}
+.nav__ul {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+.nav__item {
+    list-style: none;
+}
+.nav__link {
+    color: #f80;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 10px;
+    border-radius: 0;
+    background-color: #fff;
+    transition: background-color 0.3s, border-radius 0.3s;
+    margin: 2px 6px;
+}
+.nav__logo {
+    width: 70px;
+}
+.nav__link:hover {
+    background-color: rgba(255, 136, 0, 0.553);
+    border-radius: 20px;
+}
+.link--login {
+    background-color: #f80;
+    color: #fff;
+    border-radius: 20px;
+}
+.link--login:hover {
+    background-color: rgba(255, 136, 0, 0.453);
+    padding: 8px 24px;
+    margin-left: 6px;
+}
+.nav__ul-container {
+    flex-grow: 4;
+    text-align: center;
+}
+.nav__logo-container{
+    flex-grow: 1;
+    text-align: center;
+}
+/*Seccion main*/
+main {
+    max-width: 1000px;
+    margin: auto;
+    font-size: 25px;
+    text-wrap: pretty;
+}

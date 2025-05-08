@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Pagina Web</title>
+    <link rel="stylesheet" href="Estilo_Pagina.css">
+</head>
+<body>
+    <header class="header">
+        <input type="checkbox" class="header__checkbox" id="open.menu">
+        <!-- La etiqueta tendra el rol del input -->
+        <label for="open.menu" class="header__open-nav-button" role="button">=</label>
+        <div class="header__logo-container">
+            <img class="header__logo" src="logo java.png">
+        </div>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="#">Menu</a></li>
+                <li class="header__nav-item"><a href="#">About</a></li>
+                <li class="header__nav-item"><a href="#">Portafolio</a></li>
+                <li class="header__nav-item"><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="profile">
+        <div class="profile__wrapper">
+            <div class="profile__img-container">
+                <img src="logo python.png" class="profile__img">
+            </div>
+            <div class="profile__data-container">
+                <div class="profile__data">
+                    <div class="profile__description">
+                        <h1>Quien soy</h1>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi vitae dignissimos odio voluptas corrupti, iure neque minima cumque expedita rerum consectetur cum sequi voluptatem impedit eius accusantium eum? Explicabo, enim.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint neque esse architecto laudantium nostrum minima suscipit, ut odit rerum accusamus incidunt nemo labore iusto necessitatibus sequi alias. Voluptatem, at neque.
+                        </p>
+                    </div>
+                    <div class="profile__skills-container">
+                        <h2>Skills</h2>
+                        <ul>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--80">80%</div>
+                                </div>
+                                <span class="profile__skill-name">HTML</span>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--70">70%</div>
+                                </div>
+                                <span class="profile__skill-name">Python</span>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--60">60%</div>
+                                </div>
+                                <span class="profile__skill-name">Java</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="portfolio">
+        <h2 class="portfolio__title">Portfolio section</h2>
+        <div class="portfolio__proyect-container">
+            <div class="portfolio__proyect">
+                <h2 class="portfolio_proyect-name">Proyect 1</h2>
+            </div>
+        </div>
+        <div class="portfolio__proyect-container">
+            <div class="portfolio__proyect"> 
+                <h2 class="portfolio_proyect-name">Proyect 2</h2>
+            </div>
+        </div>
+        <div class="portfolio__proyect-container">
+            <div class="portfolio__proyect">
+                <h2 class="portfolio_proyect-name">Proyect 3</h2>
+            </div>
+        </div>
+        <div class="portfolio__proyect-container">
+            <div class="portfolio__proyect">
+                <h2 class="portfolio_proyect-name">Proyect 4</h2>
+            </div>
+        </div>
+    </section>
+    <section class="form">
+        <h2 class="from__title">Contacto</h2>
+        <form class="form__form">
+            <div class="form__input-container">
+                <label>Nombre
+                    <input type="text" placeholder="Name">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label>Apellido
+                    <input type="text" placeholder="Apellido">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label>Email
+                    <input type="email" placeholder="nombre@gmail.com">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label>Mensaje
+                    <textarea placeholder="Escriba un mensaje"></textarea>
+                </label>
+            </div>
+            <div class="form__input-container">
+                <input type="submit">
+            </div>
+        </form>
+    </section>
+    <footer>
+        <strong>Canal 13</strong> -Copyright
+    </footer>
+</body>
+</html>

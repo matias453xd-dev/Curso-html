@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+}
+.flex-item {
+    width: 150px;
+    height: 150px;
+    background-color: #f00;
+    margin: 10px;
+    padding: 75px;
+    color: white;
+    text-align: center;
+}
+.flex-item:first-child {
+    background-color: rgb(164, 0, 0);
+}
+/*row reverse, hace que cambien de direccion en fila de derecha a izquierda*/
+/*column, hace que se ordenen en columnas*/
+/*flex-wrap, se acomodan automaticamente en el espacio disponible*/
+.Flexbox {
+    display: flex;
+    flex-direction: row-reverse;  
+    flex-wrap: wrap;
+}
+.flex-item:last-child {
+    background-color: rgb(96, 0, 0);
+}

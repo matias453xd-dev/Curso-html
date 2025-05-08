@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+* {
+    box-sizing: border-box;
+}
+.box {
+    
+    background-color: #e43;
+    display: grid;
+    justify-content: center;
+    color: #fff;
+    margin: 120px auto;
+    font-size: 30px;
+    padding: 0 40px;
+    /* La funcion min elije el valor mas pequeño, 
+    en este caso es el 600px, pero al encogerse
+    se adaptará al 100% */
+    /* width: min(600px, 100%); */
+
+    /* clamp: (minimo, tamaño ideal, maximo); */
+    width: clamp(800px, 100%, 1400px);
+    border: 5px solid #000;
+    font-size: clamp(2.4rem, 2vw, 5rem);
+}
+h1 {
+    font-size: 2.4em;
+    margin-bottom: 0;
+}
+/* ------Variables----- */
+.box2 {
+    /* Las variables se declaran con 2 "--" */
+    --color-principal: #48e;
+    --color-letras: #4e4;
+    --color-borde:#e48;
+    background-color: var(--color-principal);
+    display: grid;
+    justify-content: center;
+    color: var(--color-letras);
+    margin: 120px auto;
+    font-size: 30px;
+    padding: 0 40px;
+    /* calc() se utiliza para hacer calculos matematicos */
+    /* El ancho minimo es de 300px */
+    width: calc(50% + 300px);
+    border: 5px solid var(--color-borde);
+    font-size: clamp(2.4rem, 2vw, 5rem);
+}
+
+/* Creando variables correctamente*/
+@property --color {
+    /* Parametro color */
+    syntax: "<color>";
+    /* No hereda */
+    inherits: false;
+    initial-value: rgb(232, 238, 68);
+}

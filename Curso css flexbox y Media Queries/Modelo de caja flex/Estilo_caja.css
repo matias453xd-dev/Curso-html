@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    background-color: #48e;
+}
+.container {
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    padding: 10px;
+    box-sizing: border-box; 
+    font-size: 48px;
+    /* Evitar el desbordamiento */
+    overflow: scroll; /*Mostrar con una barra de scroll*/
+    text-overflow: ellipsis; /*El texto que desborda lo coloca como puntos suspensivos*/
+
+}
+.seccion {
+    border: 5px solid #fff;
+    width: 250px;
+    height: 500px;
+    box-sizing: border-box;
+    position: relative;
+    /* display flex se debe aplicar al contenedor */
+    display:flex;
+}
+.caja {
+    background-color: #e44;
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    position: sticky; 
+    /*En position absolute tenemos control total sobre las coordenadas de la caja*/
+    /* Position relative ajusta las coordenas con respecto a un punto de referencia */
+    right: 0;
+    top: 0;
+}

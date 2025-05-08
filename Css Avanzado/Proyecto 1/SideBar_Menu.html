@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sidebar menu</title>
+    <link rel="stylesheet" href="Estilo_Barra_Lateral.css">
+    <!-- Importar iconos -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+    <aside class="sidebar">
+        <form class="sidebar__form">
+            <input type="checkbox" id="open-menu">
+            <label class="material-symbols-outlined" for="open-menu">close</label>
+            <label class="material-symbols-outlined open-button" for="open-menu">double_arrow</label>
+        </form>
+        <picture class="sidebar__picture">
+            <source srcset="Espeon.png" media="(max-width:57.5rem)">
+            <img src="Userbox_creeper.svg.png" class="creeper">
+        </picture>
+        <nav class="sidebar__nav">
+            <ul>
+                <li class="sidebar__item">
+                    <span class="material-symbols-outlined">Notifications</span>
+                    <a href="#">Notifications</a>
+                </li>
+                <li class="sidebar__item">
+                    <span class="material-symbols-outlined">mail</span>
+                    <a href="#">Email</a>
+                </li>
+                <li class="sidebar__item">
+                    <span class="material-symbols-outlined">Shopping_cart</span>
+                    <a href="#">Shopping</a>
+                </li>
+                <li class="sidebar__item"> 
+                    <span class="material-symbols-outlined">account_balance</span>
+                    <a href="#">account_balance</a>
+                </li>
+                <li class="sidebar__item">
+                    <span class="material-symbols-outlined">Settings</span>
+                    <a href="#">Settings</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="sidebar__profile">
+            <ul>
+              <li class="sidebar__item">
+                <img src="Umbreon.png" class="umbreon">
+                <span>Profile</span>
+              </li> 
+              <li class="sidebar__item">
+                <span class="material-symbols-outlined">logout</span>
+                <a href="#">Logout</a>
+              </li> 
+            </ul>
+        </div>
+    </aside>
+</body>
+</html>

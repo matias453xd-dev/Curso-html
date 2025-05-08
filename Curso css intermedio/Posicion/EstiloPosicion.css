@@ -1,0 +1,53 @@
+/*Colocando la posicion en relativo nos permite moverlo*/
+body {
+    margin: 0;
+    background-color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #0f0;
+    color: white;
+    position: relative; 
+}
+/*Posicion absoluta, no ocupa espacio en la pagina*/
+.box--blue {
+    background-color: #00f;
+    bottom: 30px;
+}
+/*bottom va para arriba*/
+.box--red {
+    background-color: #f00;
+    bottom: 50px;
+}
+.contenedor {
+    border: 4px solid #000;
+    margin: 20px;
+}
+.modal {
+    position: absolute;
+    background-color: #0009;
+    width: 100vw;
+    height: 100vw;
+}
+.modal__content {
+    background-color: #fff;
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    position: relative;
+}
+.modal__title {
+    margin-top: 10px;
+    text-align: center;
+}
+.modal__class-button { 
+    background-color: #000;
+    color: #fff;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 4px 12px;
+}

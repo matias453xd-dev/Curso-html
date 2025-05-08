@@ -1,0 +1,106 @@
+/*holy grail es un tipo de diseño de pagina*/
+body {
+    margin: 0;
+    font-family:serif;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ededed;
+}
+.main-wrapper, header, footer, nav, ul {
+    width: 100%;
+}
+div, body {
+    box-sizing: border-box;
+}
+/*Encabezado*/
+.header {
+    background-color: rgb(0, 132, 233);
+    font-size: 18px;
+}
+.main-navbar ul {
+    display: flex;
+    padding: 0;
+    justify-content: center;
+}
+.main-navbar li {
+    list-style: none;
+    margin: 4px;
+}
+.main-navbar a {
+    color: #fff;
+    display: inline-block;
+    padding: 6px;
+}
+nav a {
+    text-decoration: none;
+}
+/*Seccion principal/ Main section */
+.main-wrapper {
+    display: flex;
+    flex-grow: 1;
+    max-width: 1024px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.main-wrapper aside {
+    flex-grow: 1;
+}
+aside, main {
+    padding: 10px 20px;
+    flex-basis: 0;
+    background-color: #fff;
+}
+main {
+    min-width: 300px;
+    flex-grow: 2;
+}
+.secondary-navbar {
+    min-width: 10rem;
+    text-align: center;
+}
+.secondary-navbar ul {
+    padding: 0;
+}
+.secondary-navbar li {
+    color: #48e;
+    display: inline-block;
+    padding: 8px;
+}
+aside:last-child {
+    min-width: 10rem;
+}
+a:hover {
+    opacity: 0.7;
+}
+h1, h2, h3 {
+    text-wrap:balance;
+}
+p {
+    text-wrap: pretty;
+}
+/*Pie de pagina / Footer*/
+
+footer {
+    margin-top: auto;
+    padding: 40px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+/*Cuando la resolucion baja a tal tamaño, se ejecuta*/
+/*Mobile First, para dispositivos moviles*/
+@media screen and (max-width: 600px) {
+    aside:last-child {
+        display: none;
+    }
+}
+@media screen and (max-width: 400px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+}
+
+

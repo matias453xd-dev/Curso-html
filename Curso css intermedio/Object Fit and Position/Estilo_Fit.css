@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*Object-Fit permite adaptar las imagenes*/
+/*Object-Position permite mostrar una parte de la imagen*/
+img {
+    width: 500px;
+    height: 300px;
+    object-fit: contain;
+    border: 2px solid #000;
+    margin-top: 50px;
+    margin-left: 50px;
+    object-position: 50px 50px;
+}

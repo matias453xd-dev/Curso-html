@@ -1,0 +1,65 @@
+li {
+    padding: 10px;
+}
+/*Primera letra*/
+h1::first-letter {
+    color: #f00;
+    font-size: 3em;
+    letter-spacing: -8px;
+}
+/*Primera linea*/
+div::first-line {
+    color: #00f;
+    font-weight: bold;
+
+}
+/*Cuando lo arrastramos con el mouse*/
+div::selection {
+    background-color: #0f0;
+}
+input::placeholder {
+    color: purple;
+    padding: 10px;
+}
+input[type="email"] {
+    width: 100%;
+}
+/*Se aplica a los circulos al costado*/
+li::marker {
+    color: yellow;
+}
+/*Se aplica antes del contenido del li*/
+li::before {
+    content: "/";
+}
+li::after {
+    content: " ^";
+    color: #f00;
+}
+.favorito{
+    font-size: 1.1em;
+    color: #00f;
+}
+ul {
+    border: 3px solid #000;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.lista1 {
+    opacity: 0.3;
+    background-color: aliceblue;
+}
+.lista2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+.lista3 {
+    border-radius: 5px;
+}
+.elem6 {
+    color: purple;
+}
+/*Display: Mostrar */
+div {
+    display: inline;
+    background-color: #000;
+    color: white;
+}

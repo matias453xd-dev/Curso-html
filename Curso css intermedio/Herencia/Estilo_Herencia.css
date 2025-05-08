@@ -1,0 +1,19 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: #457;
+    width: 50%;
+    margin: 10px;
+}
+h1 {
+    color: inherit;
+}
+/*inherit = heredar*/
+p {
+    color: blue;
+    width: inherit;
+    font-family: revert;
+}
+h2 {
+    color: inherit;
+    margin: revert;
+}

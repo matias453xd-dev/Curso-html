@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Etiquetas</title>
+    <link rel="stylesheet" href="EstiloEtiqueta.css">
+</head>
+<body>
+    <form>
+        <h1>Blue label</h1>
+        <fieldset>
+            <legend>Informacion basica</legend>
+            <div class="etiqueta">
+                <label for="nombre">Nombre completo
+                  <input type="text" placeholder="Nombre" id="nombre">
+                </label>
+            </div>
+            <div class="email">
+                <label for="correo">Email
+                    <input type="email" placeholder="Ingresar email" id="correo">
+                </label>
+            </div>
+            <div class="texto">
+                <label for="mensaje">Comentario
+                  <textarea rows="4" placeholder="Escriba un mensaje" id="mensaje"></textarea>
+                </label>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Informacion de contacto</legend>
+            <div class="texto">
+                <label for="confirmo">Ingrese su email
+                    <input type="email" id="confirmo">
+                </label>
+            </div>
+            <div class="texto">
+                <label for="referencia">referente
+                    <input list="referencia" name="Referente">
+                    <datalist id="referencia" name="type_of_user">
+                        <option value="Soy Matias">Estudiante universitario</option>
+                        <option value="Una empresa">Una empresa donde trabajé</option>
+                        <option value="Un amigo">Me recomendo un amigo</option>
+                    </datalist>
+                </label>
+            </div>
+        </fieldset>
+        <div class="texto">
+            <label for="check">Acepta los <a href="terms.html">terminos y condiciones</a>
+                <input type="checkbox" id="check">
+            </label>
+        </div>
+    </form>
+</body>
+</html>
